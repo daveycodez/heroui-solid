@@ -1,5 +1,11 @@
 # heroui-solid
 
+> [!WARNING]
+> **This repo is deprecated and no longer maintained.** Please use dnevb's `heroui-solid`
+> instead: [GitHub](https://github.com/dnevb/heroui-solid) ·
+> [npm](https://www.npmjs.com/package/heroui-solid). It has more components and requires
+> Solid 2 (the code in this repo is for Solid 1.9).
+
 **Unofficial** [SolidJS](https://solidjs.com) port of [HeroUI v3](https://heroui.com).
 
 **Docs & live previews:** <https://daveycodez.github.io/heroui-solid/>
@@ -17,11 +23,16 @@
 
 ## Install
 
-Requires [Tailwind CSS v4](https://tailwindcss.com/docs/installation/framework-guides),
-same as HeroUI for React.
+The code in this repo was never published to npm. `bun add heroui-solid` installs
+[dnevb's package](https://www.npmjs.com/package/heroui-solid), which requires Solid 2; see
+[its repo](https://github.com/dnevb/heroui-solid) for setup.
+
+The rest of this section describes the code in this repo, for reference. It requires
+[Tailwind CSS v4](https://tailwindcss.com/docs/installation/framework-guides), same as
+HeroUI for React.
 
 ```bash
-bun add @heroui/styles heroui-solid
+bun add @heroui/styles
 ```
 
 Then add to the CSS file your Tailwind build compiles (import order matters):
@@ -60,7 +71,7 @@ bun nx dev docs
 
 | Path | What |
 |---|---|
-| `packages/heroui-solid` | The publishable component library |
+| `packages/heroui-solid` | The component library |
 | `apps/docs` | Solidbase documentation site with live previews |
 
 Built with Nx + bun; lint/format via biome.
